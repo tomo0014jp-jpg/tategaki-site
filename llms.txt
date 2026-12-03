@@ -7,9 +7,9 @@
 ## Quick Facts / 概要
 
 - **Product / プロダクト名**: TateGaki / 縦書きエディタ
-- **Marketplace**: https://workspace.google.com/marketplace/app/tategaki_%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF/351112416478
-- **Website (Japanese)**: https://tategaki.site/
-- **Website (English)**: https://tategaki.site/en/
+- [Marketplace](https://workspace.google.com/marketplace/app/tategaki_%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF/351112416478): Google Workspace Marketplace listing / 掲載ページ
+- [Website (Japanese)](https://tategaki.site/): 日本語サイト
+- [Website (English)](https://tategaki.site/en/): English site
 - **Pricing / 料金**: Freemium — core features free, optional layout features via TateGaki Pro (¥500/month or ¥1,500/year — about ¥125/month, tax incl.) / 基本機能は無料、一部レイアウト機能は「TateGaki Pro」（月額500円または年額1,500円〈月あたり125円〉・税込）で提供中
 - **Organization license / 組織ライセンス**: Up to 100 seats — ¥9,800/year; 101–1,000 seats — ¥29,800/year (tax incl.). Details: https://tategaki.site/organization.html / 〜100席 年9,800円・101〜1,000席 年29,800円（税込）。詳細は https://tategaki.site/organization.html
 - **Primary language / 主要言語**: Japanese / 日本語
