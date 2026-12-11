@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-11-17",
-  "asOfLabel": "2026年11月17日時点",
-  "asOfLabelEn": "As of November 17, 2026",
-  "installsLabel": "5万インストール",
-  "installsLabelNum": "50,000",
-  "installsLabelEn": "over 50,000 installs",
-  "domainCount": 79,
+  "asOf": "2026-12-09",
+  "asOfLabel": "2026年12月9日時点",
+  "asOfLabelEn": "As of December 9, 2026",
+  "installsLabel": "7万インストール",
+  "installsLabelNum": "70,000",
+  "installsLabelEn": "over 70,000 installs",
+  "domainCount": 88,
   "milestones": [
     {
       "date": "2026-06-17",
@@ -55,6 +55,13 @@
       "dateLabelEn": "Nov 17",
       "label": "5万インストール突破・79組織ドメインで導入（11月17日時点）",
       "labelEn": "over 50,000 installs / adopted across 79 organization domains (as of Nov 17)"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12月9日",
+      "dateLabelEn": "Dec 9",
+      "label": "7万インストール突破・88組織ドメインで導入（12月9日時点）",
+      "labelEn": "over 70,000 installs / adopted across 88 organization domains (as of Dec 9)"
     }
   ],
   "rating": "4",
