@@ -63,17 +63,27 @@ function renderNewsBox(label) {
     // 枠からはみ出して読めなくなる。
     return `        <li><span class="nw"><time datetime="${m.date}">${label.date(m)}</time></span>${label.sep}${text}</li>`;
   });
-  // メディア掲載は Marketplace の実績一覧の上に、別のリストとして置く（日本語のみ）。
-  const mediaRows = (label.media || []).map(
-    (m) =>
-      `        <li><span class="nw"><time datetime="${m.date}">${m.dateLabel}</time></span>${label.sep}<a href="${m.url}" target="_blank" rel="noopener">${m.label}</a></li>`
-  );
+  // メディア掲載 → プレスリリース → Marketplace の実績、の順に別々のリストで置く
+  // （メディア掲載とプレスリリースは日本語のみ）。
+  const linkRow = (m) =>
+    `        <li><span class="nw"><time datetime="${m.date}">${m.dateLabel}</time></span>${label.sep}<a href="${m.url}" target="_blank" rel="noopener">${m.label}</a></li>`;
+  const mediaRows = (label.media || []).map(linkRow);
+  const pressRows = (label.press || []).map(linkRow);
   const mediaList = mediaRows.length
     ? ['      <ul class="news-list news-media">', ...mediaRows, '      </ul>']
+    : [];
+  const pressList = pressRows.length
+    ? [
+        '      <p class="news-label">プレスリリース</p>',
+        '      <ul class="news-list news-media">',
+        ...pressRows,
+        '      </ul>',
+      ]
     : [];
   return [
     `    <div class="news-scroll" role="region" aria-label="${label.aria}" tabindex="0">`,
     ...mediaList,
+    ...pressList,
     '      <p class="news-label">Google Workspace Marketplace</p>',
     '      <ul class="news-list">',
     ...rows,
@@ -89,6 +99,7 @@ function renderIndexJa() {
     date: (m) => m.dateLabel,
     text: (m) => m.label,
     media: [...media.items].sort((a, b) => b.date.localeCompare(a.date)),
+    press: [...media.pressReleases].sort((a, b) => b.date.localeCompare(a.date)),
   });
 }
 

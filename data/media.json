@@ -12,5 +12,19 @@
       "label": "ビギナーズリンクに、TateGakiの開発者インタビューが掲載されました。",
       "url": "https://career.medi-site.co.jp/media/tategaki/"
     }
+  ],
+  "pressReleases": [
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12月11日",
+      "label": "「TateGaki」累計インストール7万件を突破！",
+      "url": "https://prtimes.com/main/html/rd/p/000000002.000185394.html"
+    },
+    {
+      "date": "2026-06-17",
+      "dateLabel": "6月17日",
+      "label": "「TateGaki」累計インストール3,400件を突破！",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000185394.html"
+    }
   ]
 }
